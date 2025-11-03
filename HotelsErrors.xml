@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Hotels xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Hotels.xsd">
+	<Hotel Rating="4.2">
+		<Name>Westin</Name>
+		<Phone>480-968-8885</Phone>
+		<Phone>800-937-8461</Phone>
+		<Address NearestAirport="Sky Harbor">
+			<Number>11</Number>
+			<Street>E 7th St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel>
+		<Name>Hilton</Name>
+		<Phone>626-938-9287</Phone>
+		<Phone>123-333-8176</Phone>
+		<Phone>918-019-0293</Phone>
+		<Address>
+			<Number>56</Number>
+			<Street>S Pointe Parkway</Street>
+			<City>Los Angeles</City>
+			<State>CA</State>
+			<Zip>90077</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel Rating="6.7">
+		<Name>Ramada Inn</Name>
+		<Address NearestAirport="Dallas Fort-Worth">
+			<Number>45</Number>
+			<Street>W 42nd St</Street>
+			<City>Dallas</City>
+			<State>TX</State>
+			<Zip>75232</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel Rating="1.2">
+		<Name>Holiday Inn</Name>
+		<Phone>832-123-2144</Phone>
+		<Address NearestAirport="O'Hare International">
+			<Number>89</Number>
+			<Street>S Random Rd</Street>
+			<City>Chicago</City>
+			<State>IL</State>
+			<Zip>60127</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel>
+		<Name>Hilton</Name>
+		<Phone>716-191-3123</Phone>
+		<Phone>249-928-2912</Phone>
+		<Address NearestAirport="Seattle-Tacoma International">
+			<Number>42</Number>
+			<Street>W Pike St</Street>
+			<City>Seattle</City>
+			<State>WA</State>
+			<Zip>98102</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel Rating="8.3">
+		<Name>Best Western</Name>
+		<Phone>624-129-2134</Phone>
+		<Address NearestAirport="Miami International">
+			<Number>59</Number>
+			<Street>Brickell Ave</Street>
+			<City>Miami</City>
+			<State>FL</State>
+			<Zip>33114</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel Rating="4.3">
+		<Name>Hampton Inn</Name>
+		<Phone>581-291-2134</Phone>
+		<Phone>482-928-1241</Phone>
+		<Phone>817-191-2131</Phone>
+		<Phone>528-192-5285</Phone>
+		<Address NearestAirport="Orlando International">
+			<Number>83</Number>
+			<Street>N Orange Ave</Street>
+			<City>Orlando</City>
+			<State>FL</State>
+			<Zip>32803</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel>
+		<Name>Hyatt Place</Name>
+		<Name>Wyndham</Name>
+		<Phone>613-121-3134</Phone>
+		<Address NearestAirport="George Bush Intercontinental">
+			<Number>2800</Number>
+			<Street>N Terminal Rd</Street>
+			<City>Houston</City>
+			<State>TX</State>
+			<Zip>77032</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel Rating="6.2">
+		<Name>Hampton Inn</Name>
+		<Phone>312-912-9182</Phone>
+		<Phone>650-394-2342</Phone>
+		<Phone>433-983-9328</Phone>
+		<Phone>323-131-8573</Phone>
+		<Phone>191-292-1821</Phone>
+		<Address NearestAirport="Albany International">
+			<Number>737</Number>
+			<Street>Albany Shaker Rd</Street>
+			<City>Albany</City>
+			<State>NY</State>
+			<Zip>12211</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel>
+		<Name>Wyndham</Name>
+		<Phone>909-817-2144</Phone>
+		<Address NearestAirport="San Diego International">
+			<Number>45</Number>
+			<Street>Harbor Island Dr</Street>
+			<City>San Diego</City>
+			<State>CA</State>
+			<Zip>92101</Zip>
+		<Address>
+	</Hotel>
+</Hotel>
